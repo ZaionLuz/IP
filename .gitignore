@@ -1,0 +1,10 @@
+# Binários e saídas de compilação
+*.exe
+*.o
+*.out
+output/
+# Editor
+.vscode/
+# Sistema
+.DS_Store
+Thumbs.db
